@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LibMan")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a3c68dc0bc6c592f17b03e2c11811e7f9bea040c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+93648fcb35701d168a1891432745d035ac00b29a")]
 [assembly: System.Reflection.AssemblyProductAttribute("LibMan")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LibMan")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
